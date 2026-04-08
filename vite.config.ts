@@ -21,6 +21,9 @@ export default defineConfig(({ mode }) => ({
       workbox: {
         navigateFallbackDenylist: [/^\/~oauth/],
         globPatterns: ["**/*.{js,css,html,ico,png,svg,woff2}"],
+        // --- AJOUTE CETTE LIGNE ICI ---
+        maximumFileSizeToCacheInBytes: 4000000, 
+        // ------------------------------
       },
       manifest: {
         name: "WinD - Portefeuille Mobile",
